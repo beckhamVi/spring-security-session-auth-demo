@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Admin</title></head>
+<body>
+
+<h2>Panel Admin</h2>
+<p>Bienvenido, <span th:text="${usuario}"></span></p>
+
+<!-- POST requerido porque CSRF está activo; th:action inyecta el token -->
+<form method="post" th:action="@{/logout}">
+    <button type="submit">Cerrar sesión</button>
+</form>
+
+</body>
+</html>
